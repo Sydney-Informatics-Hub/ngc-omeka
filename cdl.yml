@@ -1,0 +1,3 @@
+supporting:   # other repositories that make up Curated Collections
+  - Sydney-Informatics-Hub/curated-collections-terraform
+  - Sydney-Informatics-Hub/omeka-s-docker
